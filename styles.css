@@ -219,3 +219,10 @@ h1 { letter-spacing: .005em; }
 .game-feature.g-amber { --edge: var(--g-amber); --acc: var(--g-amber); --acc-bg: rgba(238,106,58,.15); }
 .game-feature .pill { background: var(--acc); color: #0b0b0d; }
 .game-feature .tag { background: var(--acc-bg); border-color: transparent; color: var(--acc); }
+/* round 1 fixes: narrow fallbacks, same menu as home */
+h1, h2, h3, .brand { font-family: "Barlow Condensed", "Arial Narrow", "Roboto Condensed", "Helvetica Neue", Arial, sans-serif; overflow-wrap: anywhere; }
+@media (max-width: 900px) {
+  .nav { padding: 8px 0; gap: 4px 16px; min-height: 60px; }
+  .nav-links { gap: 2px 12px; width: 100%; align-content: flex-start; }
+  .nav-links a:not(.btn) { display: inline-flex; align-items: center; min-height: 36px; font-size: .9rem; line-height: 1.2; }
+}

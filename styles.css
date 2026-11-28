@@ -224,3 +224,4 @@ h1, h2, h3, .brand { font-family: "Barlow Condensed", "Arial Narrow", "Roboto Co
   .nav-links { gap: 2px 12px; width: 100%; align-content: flex-start; }
   .nav-links a:not(.btn) { display: inline-flex; align-items: center; min-height: 36px; font-size: .9rem; line-height: 1.2; }
 }
+@media (min-width: 901px) { .coming.shots { grid-template-columns: repeat(3, 1fr); } }

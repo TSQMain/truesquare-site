@@ -206,3 +206,16 @@ h1 { letter-spacing: .005em; }
   .brand-logo .logo-mark { width: 32px; }
   .brand-logo .logo-word { height: 15px; }
 }
+
+/* rework mock 2026-11-28 */
+:root { --g-shatter: #29d3f0; --g-shatter-2: #e84fd0; --g-sit: #f0a93a; --g-amber: #ee6a3a; }
+#mock-banner { background: repeating-linear-gradient(-45deg, #16110a 0 14px, #f0a93a 14px 28px); text-align: center; padding: .5rem; }
+#mock-banner span { display: inline-block; background: #16110a; color: #f5c460; font-weight: 800; letter-spacing: .04em; padding: .35rem .9rem; border-radius: 6px; font-size: .95rem; }
+.nav-links { gap: .35rem .85rem; }
+.game-feature { position: relative; }
+.game-feature::before { content: ""; position: absolute; left: 0; right: 0; top: 0; height: 4px; z-index: 2; background: var(--edge); }
+.game-feature.g-shatter { --edge: linear-gradient(90deg, var(--g-shatter), var(--g-shatter-2)); --acc: var(--g-shatter); --acc-bg: rgba(41,211,240,.13); }
+.game-feature.g-sit { --edge: var(--g-sit); --acc: var(--g-sit); --acc-bg: rgba(240,169,58,.13); }
+.game-feature.g-amber { --edge: var(--g-amber); --acc: var(--g-amber); --acc-bg: rgba(238,106,58,.15); }
+.game-feature .pill { background: var(--acc); color: #0b0b0d; }
+.game-feature .tag { background: var(--acc-bg); border-color: transparent; color: var(--acc); }

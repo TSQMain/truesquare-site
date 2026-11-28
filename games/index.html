@@ -4,15 +4,15 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Games | TrueSquare Digital</title>
-<meta name="description" content="Sit Tight: Car Parking Jam is live. Amber Fire: Night Bubble Match is live too. Shatterwave: Music Shooter is live too.">
+<meta name="description" content="Shatterwave: Music Shooter is live. Sit Tight: Car Parking Jam is live too. Amber Fire: Night Bubble Match is live too.">
 <meta name="theme-color" content="#0b0b0d">
 <link rel="icon" type="image/png" href="/assets/favicon.png">
 <link rel="canonical" href="https://www.truesquaredigital.com/games/">
 <meta property="og:title" content="Games | TrueSquare Digital">
-<meta property="og:description" content="Sit Tight: Car Parking Jam is live. Amber Fire: Night Bubble Match is live too. Shatterwave: Music Shooter is live too.">
+<meta property="og:description" content="Shatterwave: Music Shooter is live. Sit Tight: Car Parking Jam is live too. Amber Fire: Night Bubble Match is live too.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://www.truesquaredigital.com/games/">
-<meta property="og:image" content="https://www.truesquaredigital.com/assets/sittight-og.jpg">
+<meta property="og:image" content="https://www.truesquaredigital.com/assets/shatterwave-card.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -20,12 +20,14 @@
 <link rel="stylesheet" href="/styles.css">
 </head>
 <body>
+<div id="mock-banner"><span>MOCKUP. Not live.</span></div>
 <header class="site-header">
   <div class="wrap nav">
     <a class="brand brand-logo" href="/" aria-label="TrueSquare Digital home"><img class="brand-mark logo-mark" src="/assets/tsq-logo-mark.png" width="38" height="39" alt=""><img class="logo-word" src="/assets/tsq-wordmark.png" width="450" height="47" alt="TrueSquare Digital"></a>
     <nav class="nav-links" aria-label="Primary">
       <a href="/games/" aria-current="page">Games</a>
       <a href="/media/">Media</a>
+      <a href="/#makers">For makers</a>
       <a href="/#studio">Studio</a>
       <a href="/#faq">FAQ</a>
       <a href="/support/">Support</a>
@@ -35,52 +37,11 @@
 <main class="wrap section">
   <p class="kicker">Catalog</p>
   <h1>Games</h1>
-  <p class="section-intro">Live titles. Everything here is original TrueSquare work.</p>
+  <p class="section-intro">Three live games. Everything here is original TrueSquare work.</p>
 
-  <article class="game-feature" style="margin-bottom:1.25rem">
+  <article class="game-feature g-shatter" style="margin-bottom:1.25rem" id="shatterwave">
     <div class="game-copy">
-      <span class="pill">Available now</span>
-      <h3>Sit Tight: Car Parking Jam</h3>
-      <p class="game-meta">Unblock the amber car in a sleek, minimalist sliding traffic puzzle. Campaign jobs across lots, Dual Exit mode, and a Daily 12-piece car Jigsaw.</p>
-      <div class="tags">
-        <span class="tag">Android</span>
-        <span class="tag">Puzzle</span>
-        <span class="tag">Contains ads</span>
-      </div>
-      <div class="hero-cta">
-        <a class="play-badge" href="https://play.google.com/store/apps/details?id=com.truesquare.sittight&referrer=utm_source%3Dwebsite%26utm_medium%3Dweb%26utm_campaign%3Dtsq_organic" rel="noopener" target="_blank"><img src="/assets/google-play-badge.png" width="240" height="93" alt="Get it on Google Play"></a>
-        <a class="btn btn-ghost" href="https://www.youtube.com/@TrueSquareDigital" rel="noopener" target="_blank">YouTube</a>
-      </div>
-    </div>
-    <div class="game-media">
-      <img src="/assets/sittight-card.jpg" alt="Sit Tight Dual Exit board">
-    </div>
-  </article>
-
-  <article class="game-feature" style="margin-bottom:1.25rem">
-    <div class="game-copy">
-      <span class="pill">Available now</span>
-      <h3>Amber Fire: Night Bubble Match</h3>
-      <p class="game-meta">Shoot. Match. Survive. Aim glossy spheres into bonded triples, chain combos, arm bombs and shake the board with an Earthquake before the night closes in.</p>
-      <div class="tags">
-        <span class="tag">Android</span>
-        <span class="tag">Arcade match shooter</span>
-        <span class="tag">Contains ads</span>
-      </div>
-      <div class="hero-cta">
-        <a class="play-badge" href="https://play.google.com/store/apps/details?id=com.truesquare.amberfire&referrer=utm_source%3Dwebsite%26utm_medium%3Dweb%26utm_campaign%3Dtsq_organic" rel="noopener" target="_blank"><img src="/assets/google-play-badge.png" width="240" height="93" alt="Get Amber Fire on Google Play"></a>
-        <a class="btn btn-ghost" href="https://www.youtube.com/@TrueSquareDigital" rel="noopener" target="_blank">YouTube</a>
-      </div>
-    </div>
-    <div class="game-media">
-      <img src="/assets/amber-wide.jpg" width="1080" height="700" alt="Amber Fire: Night Bubble Match title screen, a pyramid of glossy spheres">
-    </div>
-  </article>
-
-  <!-- Launch 2026-11-19 (0.1.8). Merge only when the Play listing is live, or the badge link will 404. -->
-  <article class="game-feature" style="margin-bottom:1.25rem" id="shatterwave">
-    <div class="game-copy">
-      <span class="pill">Available now</span>
+      <span class="pill pill-shatter">Available now</span>
       <h3>Shatterwave: Music Shooter</h3>
       <p class="game-meta">Shatter shapes. Dodge the wave. Waveform walls pulse to the beat, shapes chip apart into pixels and bosses wait. Drag to steer; your ship fires on its own.</p>
       <div class="tags">
@@ -99,7 +60,45 @@
     </div>
   </article>
 
+  <article class="game-feature g-sit" style="margin-bottom:1.25rem">
+    <div class="game-copy">
+      <span class="pill pill-sit">Available now</span>
+      <h3>Sit Tight: Car Parking Jam</h3>
+      <p class="game-meta">Unblock the amber car in a sleek, minimalist sliding traffic puzzle. Campaign jobs across lots, Dual Exit mode, and a Daily 12-piece car Jigsaw.</p>
+      <div class="tags">
+        <span class="tag">Android</span>
+        <span class="tag">Puzzle</span>
+        <span class="tag">Contains ads</span>
+      </div>
+      <div class="hero-cta">
+        <a class="play-badge" href="https://play.google.com/store/apps/details?id=com.truesquare.sittight&referrer=utm_source%3Dwebsite%26utm_medium%3Dweb%26utm_campaign%3Dtsq_organic" rel="noopener" target="_blank"><img src="/assets/google-play-badge.png" width="240" height="93" alt="Get it on Google Play"></a>
+        <a class="btn btn-ghost" href="https://www.youtube.com/@TrueSquareDigital" rel="noopener" target="_blank">YouTube</a>
+      </div>
+    </div>
+    <div class="game-media">
+      <img src="/assets/sittight-card.jpg" alt="Sit Tight Dual Exit board">
+    </div>
+  </article>
 
+  <article class="game-feature g-amber" style="margin-bottom:1.25rem">
+    <div class="game-copy">
+      <span class="pill pill-amber">Available now</span>
+      <h3>Amber Fire: Night Bubble Match</h3>
+      <p class="game-meta">Shoot. Match. Survive. Aim glossy spheres into bonded triples, chain combos, arm bombs and shake the board with an Earthquake before the night closes in.</p>
+      <div class="tags">
+        <span class="tag">Android</span>
+        <span class="tag">Arcade match shooter</span>
+        <span class="tag">Contains ads</span>
+      </div>
+      <div class="hero-cta">
+        <a class="play-badge" href="https://play.google.com/store/apps/details?id=com.truesquare.amberfire&referrer=utm_source%3Dwebsite%26utm_medium%3Dweb%26utm_campaign%3Dtsq_organic" rel="noopener" target="_blank"><img src="/assets/google-play-badge.png" width="240" height="93" alt="Get Amber Fire on Google Play"></a>
+        <a class="btn btn-ghost" href="https://www.youtube.com/@TrueSquareDigital" rel="noopener" target="_blank">YouTube</a>
+      </div>
+    </div>
+    <div class="game-media">
+      <img src="/assets/amber-wide.jpg" width="1080" height="700" alt="Amber Fire: Night Bubble Match title screen, a pyramid of glossy spheres">
+    </div>
+  </article>
 </main>
 <footer class="site-footer">
   <div class="wrap footer-grid">

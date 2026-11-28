@@ -180,3 +180,44 @@ h1, h2, h3 { font-family: var(--display); margin: 0; line-height: 1.02; letter-s
 @media (max-width: 860px) {
   .faq-grid { grid-template-columns: 1fr; }
 }
+
+/* rework mock 2026-11-28 */
+:root { --g-shatter: #29d3f0; --g-shatter-2: #e84fd0; --g-sit: #f0a93a; --g-amber: #ee6a3a; }
+#mock-banner { background: repeating-linear-gradient(-45deg, #16110a 0 14px, #f0a93a 14px 28px); text-align: center; padding: .5rem; }
+#mock-banner span { display: inline-block; background: #16110a; color: #f5c460; font-weight: 800; letter-spacing: .04em; padding: .35rem .9rem; border-radius: 6px; font-size: .95rem; }
+/* menu: six items, wrap cleanly on phones */
+.nav-links { flex-wrap: wrap; justify-content: flex-end; }
+/* hero: three phones, Shatterwave in front */
+.hero-art { max-width: 540px; width: 100%; margin: 0 auto; }
+.phone-front { left: 50%; top: 0; width: 256px; transform: translateX(-50%); z-index: 2; }
+.phone-side { width: 196px; top: 70px; z-index: 1; }
+.phone-sit { left: 0; transform: rotate(-7deg); }
+.phone-amber { right: 0; left: auto; transform: rotate(7deg); }
+.A .hero-art .hero-logo { left: 50%; transform: translateX(-50%); bottom: -2px; width: 96px; z-index: 3; }
+/* game accents: card edge, status pill, tags */
+.game-card::before { content: ""; position: absolute; left: 0; right: 0; top: 0; height: 4px; z-index: 2; background: var(--edge); }
+.game-card:nth-child(2) .game-media img { object-position: 50% 50%; }
+.game-card:nth-child(3) .game-media img { object-position: 50% 78%; }
+.game-card.g-shatter { --edge: linear-gradient(90deg, var(--g-shatter), var(--g-shatter-2)); --acc: var(--g-shatter); --acc-bg: rgba(41,211,240,.13); }
+.game-card.g-sit { --edge: var(--g-sit); --acc: var(--g-sit); --acc-bg: rgba(240,169,58,.13); }
+.game-card.g-amber { --edge: var(--g-amber); --acc: var(--g-amber); --acc-bg: rgba(238,106,58,.15); }
+.A .game-card .status-live { background: var(--acc); color: #0b0b0d; box-shadow: 0 0 22px var(--acc-bg); }
+.game-card .tags li { background: var(--acc-bg); color: var(--acc); }
+.game-card .genre { color: var(--ink); }
+/* for makers */
+.makers-card { padding: 32px 34px; border-radius: var(--radius); background: var(--card); border: 1px solid var(--line); box-shadow: var(--card-shadow); }
+.makers-card p { margin: 0 0 24px; max-width: 62ch; font-size: 1.2rem; color: var(--muted); }
+@media (max-width: 860px) {
+  .nav { height: auto; min-height: 60px; flex-wrap: wrap; padding: 8px 0; gap: 4px 16px; }
+  .nav-links { gap: 2px 14px; justify-content: flex-start; width: 100%; }
+  .nav-links a:nth-child(n+3) { display: inline; }
+  .nav-links a { display: inline-flex; align-items: center; min-height: 36px; font-size: .94rem; }
+  .hero-art { height: 320px; }
+  .phone-front { width: 150px; top: 0; }
+  .phone-side { width: 112px; top: 44px; }
+  .phone-sit { left: 2px; }
+  .phone-amber { right: 2px; }
+  .A .hero-art .hero-logo { width: 64px; }
+  .makers-card { padding: 24px 20px; }
+  .makers-card p { font-size: 1.08rem; }
+}

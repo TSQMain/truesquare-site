@@ -206,3 +206,22 @@ h1 { letter-spacing: .005em; }
   .brand-logo .logo-mark { width: 32px; }
   .brand-logo .logo-word { height: 15px; }
 }
+
+/* site rework 2026-11-28 */
+:root { --g-shatter: #29d3f0; --g-shatter-2: #e84fd0; --g-sit: #f0a93a; --g-amber: #e5483a; }
+.nav-links { gap: .35rem .85rem; }
+.game-feature { position: relative; }
+.game-feature::before { content: ""; position: absolute; left: 0; right: 0; top: 0; height: 4px; z-index: 2; background: var(--edge); }
+.game-feature.g-shatter { --edge: linear-gradient(90deg, var(--g-shatter), var(--g-shatter-2)); --acc: var(--g-shatter); --acc-bg: rgba(41,211,240,.13); }
+.game-feature.g-sit { --edge: var(--g-sit); --acc: var(--g-sit); --acc-bg: rgba(240,169,58,.13); }
+.game-feature.g-amber { --edge: var(--g-amber); --acc: var(--g-amber); --acc-bg: rgba(229,72,58,.16); }
+.game-feature .pill { background: var(--acc); color: #0b0b0d; }
+.game-feature .tag { background: var(--acc-bg); border-color: transparent; color: var(--acc); }
+/* round 1 fixes: narrow fallbacks, same menu as home */
+h1, h2, h3, .brand { font-family: "Barlow Condensed", "Arial Narrow", "Roboto Condensed", "Helvetica Neue", Arial, sans-serif; overflow-wrap: anywhere; }
+@media (max-width: 900px) {
+  .nav { padding: 8px 0; gap: 4px 16px; min-height: 60px; }
+  .nav-links { gap: 2px 12px; width: 100%; align-content: flex-start; }
+  .nav-links a:not(.btn) { display: inline-flex; align-items: center; min-height: 36px; font-size: .9rem; line-height: 1.2; }
+}
+@media (min-width: 901px) { .coming.shots { grid-template-columns: repeat(3, 1fr); } }

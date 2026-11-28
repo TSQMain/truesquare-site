@@ -207,10 +207,8 @@ h1 { letter-spacing: .005em; }
   .brand-logo .logo-word { height: 15px; }
 }
 
-/* rework mock 2026-11-28 */
+/* site rework 2026-11-28 */
 :root { --g-shatter: #29d3f0; --g-shatter-2: #e84fd0; --g-sit: #f0a93a; --g-amber: #e5483a; }
-#mock-banner { background: repeating-linear-gradient(-45deg, #16110a 0 14px, #f0a93a 14px 28px); text-align: center; padding: .5rem; }
-#mock-banner span { display: inline-block; background: #16110a; color: #f5c460; font-weight: 800; letter-spacing: .04em; padding: .35rem .9rem; border-radius: 6px; font-size: .95rem; }
 .nav-links { gap: .35rem .85rem; }
 .game-feature { position: relative; }
 .game-feature::before { content: ""; position: absolute; left: 0; right: 0; top: 0; height: 4px; z-index: 2; background: var(--edge); }

@@ -181,10 +181,8 @@ h1, h2, h3 { font-family: var(--display); margin: 0; line-height: 1.02; letter-s
   .faq-grid { grid-template-columns: 1fr; }
 }
 
-/* rework mock 2026-11-28 */
+/* site rework 2026-11-28 */
 :root { --g-shatter: #29d3f0; --g-shatter-2: #e84fd0; --g-sit: #f0a93a; --g-amber: #e5483a; }
-#mock-banner { background: repeating-linear-gradient(-45deg, #16110a 0 14px, #f0a93a 14px 28px); text-align: center; padding: .5rem; }
-#mock-banner span { display: inline-block; background: #16110a; color: #f5c460; font-weight: 800; letter-spacing: .04em; padding: .35rem .9rem; border-radius: 6px; font-size: .95rem; }
 /* menu: six items, wrap cleanly on phones */
 .nav-links { flex-wrap: wrap; justify-content: flex-end; }
 /* hero: three phones, Shatterwave in front */

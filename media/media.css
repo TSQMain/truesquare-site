@@ -106,3 +106,21 @@
 }
 .clip.wide { grid-column: span 2; }
 .clip.wide .clip-frame { aspect-ratio: 16/9; }
+
+/* site rework 2026-11-28 */
+.game-tag.g-shatter { color: #29d3f0; }
+.game-tag.g-sit { color: #f0a93a; }
+.game-tag.g-amber { color: #e5483a; }
+.g-tile { position: relative; }
+.g-tile.g-shatter::before, .g-tile.g-sit::before, .g-tile.g-amber::before { content: ""; position: absolute; left: 0; right: 0; top: 0; height: 4px; z-index: 2; }
+.g-tile.g-shatter::before { background: linear-gradient(90deg, #29d3f0, #e84fd0); }
+.g-tile.g-sit::before { background: #f0a93a; }
+.g-tile.g-amber::before { background: #e5483a; }
+.g-tile.g-shatter .go { color: #29d3f0; }
+.g-tile.g-sit .go { color: #f0a93a; }
+.g-tile.g-amber .go { color: #e5483a; }
+@media (max-width: 860px) {
+  /* the menu can wrap to two lines, so the game pills scroll with the page instead of sticking under it */
+  .pills-bar { position: static; }
+  .nav-links a[aria-current="page"] { padding-bottom: 0; }
+}

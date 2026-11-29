@@ -27,7 +27,7 @@
       else if (/threads\.(net|com)/i.test(ref) || /Barcelona/i.test(ua)) src = "threads";
       else if (/instagram\.com/i.test(ref) || /Instagram/i.test(ua)) src = "ig";
       else if (/youtube\.com|youtu\.be/i.test(ref)) src = "youtube";
-      else if (/tiktok\.com/i.test(ref)) src = "tiktok";
+      else if (/tiktok\.com/i.test(ref) || /musical_ly|TikTok|Bytedance/i.test(ua)) src = "tiktok";
       else if (/google\.|bing\.|duckduckgo\./i.test(ref)) src = "search";
       else if (!ref || ref.indexOf(location.host) > -1) src = "direct";
       else src = "other";

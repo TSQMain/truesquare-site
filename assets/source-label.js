@@ -14,6 +14,9 @@
       : path.indexOf("/check") === 0 ? "check"
       : path.indexOf("/review/sample") === 0 ? "sample"
       : path.indexOf("/review") === 0 ? "review"
+      : path.indexOf("/tt") === 0 ? "tt"
+      : path.indexOf("/yt") === 0 ? "yt"
+      : path.indexOf("/ig") === 0 ? "ig"
       : "other";
     var data = null;
     try { data = JSON.parse(store.getItem(KEY) || "null"); } catch (e) { data = null; }
@@ -31,6 +34,10 @@
       else if (/google\.|bing\.|duckduckgo\./i.test(ref)) src = "search";
       else if (!ref || ref.indexOf(location.host) > -1) src = "direct";
       else src = "other";
+      // our own profile-link pages say where the visitor came from
+      if ((src === "direct" || src === "other") && page === "tt") src = "tiktok";
+      if ((src === "direct" || src === "other") && page === "yt") src = "youtube";
+      if ((src === "direct" || src === "other") && page === "ig") src = "ig";
       data = { s: src, l: page, v: [] };
     }
     if (data.v.indexOf(page) < 0 && data.v.length < 6) data.v.push(page);

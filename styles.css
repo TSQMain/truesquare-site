@@ -201,6 +201,7 @@ h1 { letter-spacing: .005em; }
 .brand-logo .logo-mark { width: 38px; height: auto; filter: drop-shadow(0 0 10px rgba(240,169,58,.25)); }
 .brand-logo .logo-word { height: 20px; width: auto; }
 .footer-logo { display: inline-flex; margin-bottom: .6rem; }
+.footer-grid a.footer-logo { display: flex; width: fit-content; align-items: center; margin: 0 0 .6rem; }
 .footer-logo .logo-word { height: 18px; }
 @media (max-width: 900px) {
   .brand-logo .logo-mark { width: 32px; }

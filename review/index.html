@@ -41,6 +41,16 @@ main.legal{overflow-wrap:anywhere}
 .gf-faq h3{font-size:1.05rem;margin:1.1rem 0 0.3rem}
 .gf-faq p{margin:0 0 0.5rem}
 .rv-small{font-size:1rem}
+.gf-page h2{font-size:1.5rem;margin:2.5rem 0 0.75rem;padding-top:1.5rem;border-top:1px solid var(--line)}
+.gf-page .gf-hero+.rv-card+h2{margin-top:2.5rem}
+.gf-terms{margin:0.25rem 0 0}
+.gf-terms a.gf-link{margin:-0.55rem 0.1rem}
+.gf-cards{display:none}
+.gf-card{background:var(--bg-elev);border:1px solid var(--line);border-radius:var(--radius);padding:0.8rem 1rem;margin:0.6rem 0}
+.gf-card .gf-ph{font-weight:700;color:var(--amber-soft);margin:0 0 0.35rem}
+.gf-card .gf-row{display:flex;justify-content:space-between;gap:0.75rem;margin:0;padding:0.2rem 0;border-top:1px solid var(--line)}
+.gf-card .gf-row span:last-child{text-align:right;white-space:nowrap}
+@media (max-width:640px){.gf-desktop{display:none}.gf-cards{display:block}}
 main.legal a.gf-link{display:inline-block;min-height:44px;min-width:44px;line-height:44px;color:var(--amber);text-decoration:underline}
 </style>
 </head>
@@ -58,7 +68,7 @@ main.legal a.gf-link{display:inline-block;min-height:44px;min-width:44px;line-he
     </nav>
   </div>
 </header>
-<main class="wrap legal">
+<main class="wrap legal gf-page">
   <div class="gf-hero">
   <h1 class="rv-title">Nobody finds your app in store search.</h1>
   <p class="lede">We test the words people really type in the store, rewrite your listing to match, and show you where your users already are.</p>
@@ -66,9 +76,10 @@ main.legal a.gf-link{display:inline-block;min-height:44px;min-width:44px;line-he
 
   <div class="rv-card">
     <p class="rv-price"><strong>$29</strong> for the first 10 buyers. $49 after that.</p>
-    <a class="btn btn-primary buy-btn" href="https://buy.stripe.com/6oU00ld6xduGfQTfa41wY00" id="buy-link">Get the Get Found pack</a>
+    <a class="btn btn-primary buy-btn" href="https://buy.stripe.com/6oU00ld6xduGfQTfa41wY00" id="buy-link">Get the pack</a>
     <p class="rv-small">Delivered by email within 48 hours. One-time payment. No subscription. Payment is handled by Stripe.</p>
-    <p class="rv-small">By ordering you agree to the <a class="gf-link" href="/review/terms/">Terms</a></p>
+    <p class="rv-small gf-terms">By ordering you agree to the <a class="gf-link" href="/review/terms/">Terms</a></p>
+    <p class="rv-small"><strong>We promise the work, never rankings or installs.</strong></p>
   </div>
 
   <h2>What you get</h2>
@@ -99,9 +110,9 @@ main.legal a.gf-link{display:inline-block;min-height:44px;min-width:44px;line-he
   <h2>Price</h2>
   <div class="rv-card">
     <p class="rv-price"><strong>$29</strong> for the first 10 buyers. $49 after that.</p>
-    <a class="btn btn-primary buy-btn" href="https://buy.stripe.com/6oU00ld6xduGfQTfa41wY00">Get the Get Found pack</a>
+    <a class="btn btn-primary buy-btn" href="https://buy.stripe.com/6oU00ld6xduGfQTfa41wY00">Get the pack</a>
     <p class="rv-small">Delivered by email within 48 hours.</p>
-    <p class="rv-small">By ordering you agree to the <a class="gf-link" href="/review/terms/">Terms</a></p>
+    <p class="rv-small gf-terms">By ordering you agree to the <a class="gf-link" href="/review/terms/">Terms</a></p>
     <p class="rv-small"><strong>We promise the work, never rankings or installs.</strong></p>
   </div>
 

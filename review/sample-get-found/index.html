@@ -41,6 +41,16 @@ main.legal{overflow-wrap:anywhere}
 .gf-faq h3{font-size:1.05rem;margin:1.1rem 0 0.3rem}
 .gf-faq p{margin:0 0 0.5rem}
 .rv-small{font-size:1rem}
+.gf-page h2{font-size:1.5rem;margin:2.5rem 0 0.75rem;padding-top:1.5rem;border-top:1px solid var(--line)}
+.gf-page .gf-hero+.rv-card+h2{margin-top:2.5rem}
+.gf-terms{margin:0.25rem 0 0}
+.gf-terms a.gf-link{margin:-0.55rem 0.1rem}
+.gf-cards{display:none}
+.gf-card{background:var(--bg-elev);border:1px solid var(--line);border-radius:var(--radius);padding:0.8rem 1rem;margin:0.6rem 0}
+.gf-card .gf-ph{font-weight:700;color:var(--amber-soft);margin:0 0 0.35rem}
+.gf-card .gf-row{display:flex;justify-content:space-between;gap:0.75rem;margin:0;padding:0.2rem 0;border-top:1px solid var(--line)}
+.gf-card .gf-row span:last-child{text-align:right;white-space:nowrap}
+@media (max-width:640px){.gf-desktop{display:none}.gf-cards{display:block}}
 main.legal a.gf-link{display:inline-block;min-height:44px;min-width:44px;line-height:44px;color:var(--amber);text-decoration:underline}
 </style>
 </head>
@@ -58,9 +68,9 @@ main.legal a.gf-link{display:inline-block;min-height:44px;min-width:44px;line-he
     </nav>
   </div>
 </header>
-<main class="wrap legal">
+<main class="wrap legal gf-page">
   <p class="rv-note">Sample of the Get Found pack. Our own game, Shatterwave, on Google Play.</p>
-  <h1 class="rv-title">A Get Found pack, start to finish:<br><span class="sub">Shatterwave (Google Play)</span></h1>
+  <h1 class="rv-title">A Get Found pack, start to finish<br><span class="sub">Shatterwave (Google Play)</span></h1>
   <p>We ran our own game through the pack before selling it to anyone. This is the real before and after, completed as the days pass. We promise the work, never rankings or installs.</p>
 
   <h2>Day 0 (December 2, 2026)</h2>
@@ -99,22 +109,34 @@ main.legal a.gf-link{display:inline-block;min-height:44px;min-width:44px;line-he
   <h2>Day 14 (December 18, 2026)</h2>
   <p class="now">To be filled in on December 18, 2026. We re-search the same 10 phrases and report where Shatterwave now shows up in the first 30, who holds the top five now, and what changed in the listing and when. If nothing moved, we will say so.</p>
 
-  <div class="rv-table">
+  <div class="rv-table gf-desktop">
     <table>
       <thead><tr><th>Phrase</th><th>Day 0<br>Dec 2</th><th>Day 1<br>Dec 4</th><th>Day 14<br>Dec 18</th></tr></thead>
       <tbody>
-        <tr><td>neon boss shooter</td><td>not in first 30</td><td>position 1</td><td><em>placeholder</em></td></tr>
-        <tr><td>neon arcade game</td><td>not in first 30</td><td>not in first 30</td><td><em>placeholder</em></td></tr>
-        <tr><td>boss rush</td><td>not in first 30</td><td>not in first 30</td><td><em>placeholder</em></td></tr>
-        <tr><td>neon shooter</td><td>not in first 30</td><td>not in first 30</td><td><em>placeholder</em></td></tr>
-        <tr><td>shape shooter</td><td>not in first 30</td><td>not in first 30</td><td><em>placeholder</em></td></tr>
-        <tr><td>dodge game</td><td>not in first 30</td><td>not in first 30</td><td><em>placeholder</em></td></tr>
-        <tr><td>wall dodge game</td><td>not in first 30</td><td>not in first 30</td><td><em>placeholder</em></td></tr>
-        <tr><td>one finger shooter</td><td>not in first 30</td><td>not in first 30</td><td><em>placeholder</em></td></tr>
-        <tr><td>dodge and shoot</td><td>not in first 30</td><td>not in first 30</td><td><em>placeholder</em></td></tr>
-        <tr><td>daily boss game</td><td>not in first 30</td><td>not in first 30</td><td><em>placeholder</em></td></tr>
+        <tr><td>neon boss shooter</td><td>not in first 30</td><td>position 1</td><td>Fills in Dec 18</td></tr>
+        <tr><td>neon arcade game</td><td>not in first 30</td><td>not in first 30</td><td>Fills in Dec 18</td></tr>
+        <tr><td>boss rush</td><td>not in first 30</td><td>not in first 30</td><td>Fills in Dec 18</td></tr>
+        <tr><td>neon shooter</td><td>not in first 30</td><td>not in first 30</td><td>Fills in Dec 18</td></tr>
+        <tr><td>shape shooter</td><td>not in first 30</td><td>not in first 30</td><td>Fills in Dec 18</td></tr>
+        <tr><td>dodge game</td><td>not in first 30</td><td>not in first 30</td><td>Fills in Dec 18</td></tr>
+        <tr><td>wall dodge game</td><td>not in first 30</td><td>not in first 30</td><td>Fills in Dec 18</td></tr>
+        <tr><td>one finger shooter</td><td>not in first 30</td><td>not in first 30</td><td>Fills in Dec 18</td></tr>
+        <tr><td>dodge and shoot</td><td>not in first 30</td><td>not in first 30</td><td>Fills in Dec 18</td></tr>
+        <tr><td>daily boss game</td><td>not in first 30</td><td>not in first 30</td><td>Fills in Dec 18</td></tr>
       </tbody>
     </table>
+  </div>
+  <div class="gf-cards">
+    <div class="gf-card"><p class="gf-ph">neon boss shooter</p><p class="gf-row"><span>Day 0, Dec 2</span><span>not in first 30</span></p><p class="gf-row"><span>Day 1, Dec 4</span><span>position 1</span></p><p class="gf-row"><span>Day 14, Dec 18</span><span>Fills in Dec 18</span></p></div>
+    <div class="gf-card"><p class="gf-ph">neon arcade game</p><p class="gf-row"><span>Day 0, Dec 2</span><span>not in first 30</span></p><p class="gf-row"><span>Day 1, Dec 4</span><span>not in first 30</span></p><p class="gf-row"><span>Day 14, Dec 18</span><span>Fills in Dec 18</span></p></div>
+    <div class="gf-card"><p class="gf-ph">boss rush</p><p class="gf-row"><span>Day 0, Dec 2</span><span>not in first 30</span></p><p class="gf-row"><span>Day 1, Dec 4</span><span>not in first 30</span></p><p class="gf-row"><span>Day 14, Dec 18</span><span>Fills in Dec 18</span></p></div>
+    <div class="gf-card"><p class="gf-ph">neon shooter</p><p class="gf-row"><span>Day 0, Dec 2</span><span>not in first 30</span></p><p class="gf-row"><span>Day 1, Dec 4</span><span>not in first 30</span></p><p class="gf-row"><span>Day 14, Dec 18</span><span>Fills in Dec 18</span></p></div>
+    <div class="gf-card"><p class="gf-ph">shape shooter</p><p class="gf-row"><span>Day 0, Dec 2</span><span>not in first 30</span></p><p class="gf-row"><span>Day 1, Dec 4</span><span>not in first 30</span></p><p class="gf-row"><span>Day 14, Dec 18</span><span>Fills in Dec 18</span></p></div>
+    <div class="gf-card"><p class="gf-ph">dodge game</p><p class="gf-row"><span>Day 0, Dec 2</span><span>not in first 30</span></p><p class="gf-row"><span>Day 1, Dec 4</span><span>not in first 30</span></p><p class="gf-row"><span>Day 14, Dec 18</span><span>Fills in Dec 18</span></p></div>
+    <div class="gf-card"><p class="gf-ph">wall dodge game</p><p class="gf-row"><span>Day 0, Dec 2</span><span>not in first 30</span></p><p class="gf-row"><span>Day 1, Dec 4</span><span>not in first 30</span></p><p class="gf-row"><span>Day 14, Dec 18</span><span>Fills in Dec 18</span></p></div>
+    <div class="gf-card"><p class="gf-ph">one finger shooter</p><p class="gf-row"><span>Day 0, Dec 2</span><span>not in first 30</span></p><p class="gf-row"><span>Day 1, Dec 4</span><span>not in first 30</span></p><p class="gf-row"><span>Day 14, Dec 18</span><span>Fills in Dec 18</span></p></div>
+    <div class="gf-card"><p class="gf-ph">dodge and shoot</p><p class="gf-row"><span>Day 0, Dec 2</span><span>not in first 30</span></p><p class="gf-row"><span>Day 1, Dec 4</span><span>not in first 30</span></p><p class="gf-row"><span>Day 14, Dec 18</span><span>Fills in Dec 18</span></p></div>
+    <div class="gf-card"><p class="gf-ph">daily boss game</p><p class="gf-row"><span>Day 0, Dec 2</span><span>not in first 30</span></p><p class="gf-row"><span>Day 1, Dec 4</span><span>not in first 30</span></p><p class="gf-row"><span>Day 14, Dec 18</span><span>Fills in Dec 18</span></p></div>
   </div>
 
   <h2>What a pack gives you</h2>

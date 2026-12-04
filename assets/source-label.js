@@ -1,4 +1,4 @@
-/* TrueSquare Digital: where did a buyer of the written review come from?
+/* TrueSquare Digital: where did a buyer of the Get Found pack come from?
    No cookies, no outside service, nothing sent anywhere while browsing.
    The page keeps a short label in this tab only (sessionStorage; it is gone
    when the tab closes): the kind of place the visitor arrived from and the
